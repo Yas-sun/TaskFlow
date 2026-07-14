@@ -9,6 +9,7 @@
     <div>
 <h1>Gerencie suas tarefas aqui</h1>
     </div>
+
     <div>
         <h2>Criar tarefa</h2>
 <h3>Título:</h3>
@@ -18,7 +19,14 @@
 <p></p>
 <button onclick="criarTarefa()">criar</button>
     </div>
+
+    <div id = "listaTarefas">
+<h2>Suas tarefas...</h2>
+
+    </div>
+
     <script>
+        //classe tarefa
       class Tarefa {
     constructor(titulo, descricao, status = "pendente") {
         this.titulo = titulo;
@@ -26,9 +34,10 @@
         this.status = status;
     }
 }
-
+//array onde as tarefas irão ficar
 let array = [];
 
+//função para criação de tarefas
         function criarTarefa(){
        const titulo = document.getElementById("titulo").value;
        const descricao = document.getElementById("descricao").value;
@@ -36,8 +45,22 @@ let array = [];
        array.push(novaTarefa);
        document.getElementById("titulo").value = "";
        document.getElementById("descricao").value = "";
+       mostrarTarefa();
         }
-    
+ //função para mostrar tarefas       
+     function mostrarTarefa(){
+        const elemento = document.querySelector("#listaTarefas");
+    elemento.innerHTML = "";
+    for (let i = 0; i < array.length; i++) {
+        elemento.innerHTML += `
+            <div class="tarefa">
+                <h3>${array[i].titulo}</h3>
+                <p>${array[i].descricao}</p>
+                <span>${array[i].status}</span>
+            </div>
+        `;
+    }
+     }
     
     </script>
 </body>

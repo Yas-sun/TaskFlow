@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+</head>
+<body>
+    <div>
+<h1>Gerencie suas tarefas aqui</h1>
+    </div>
+    <div>
+        <h2>Criar tarefa</h2>
+<h3>Título:</h3>
+<input type="text" id = "titulo">
+<h3>Descrição:</h3>
+<input type="text" id = "descricao">
+<p></p>
+<button onclick="criarTarefa()">criar</button>
+    </div>
+    <script>
+      class Tarefa {
+    constructor(titulo, descricao, status = "pendente") {
+        this.titulo = titulo;
+        this.descricao = descricao;
+        this.status = status;
+    }
+}
+
+let array = [];
+
+        function criarTarefa(){
+       const titulo = document.getElementById("titulo").value;
+       const descricao = document.getElementById("descricao").value;
+       const novaTarefa = new Tarefa(titulo, descricao);
+       array.push(novaTarefa);
+       document.getElementById("titulo").value = "";
+       document.getElementById("descricao").value = "";
+        }
+    
+    
+    </script>
+</body>
+</html>

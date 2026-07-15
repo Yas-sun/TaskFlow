@@ -20,9 +20,9 @@
 <button onclick="criarTarefa()">criar</button>
     </div>
 
-    <div id = "listaTarefas">
 <h2>Suas tarefas...</h2>
 
+    <div id = "listaTarefas">
     </div>
 
     <script>
@@ -57,11 +57,17 @@ let array = [];
                 <h3>${array[i].titulo}</h3>
                 <p>${array[i].descricao}</p>
                 <span>${array[i].status}</span>
+                <button onclick ="deletarTarefa(${i})">deletar</button>
             </div>
         `;
     }
+    //função de deletar tarefas
      }
-    
+     function deletarTarefa(j){
+        array.splice(j, 1);
+        mostrarTarefa()
+        }
+        
     </script>
 </body>
 </html>

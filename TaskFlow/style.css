@@ -15,9 +15,19 @@
     flex-direction: column;
     display: flex;
     box-shadow: 10px 10px 10px rgba(3, 0, 0, 0.3);
-    margin: 0px;
+    margin: 0px auto;
     padding: 150px;
     gap: 2px;
     width: 150px;
     height: 50px;
+    margin-bottom: 20px;
+
+}
+.inp{
+    border-radius: 30px;
+}
+
+#tC{
+    font-size: 25x;
+    
 }

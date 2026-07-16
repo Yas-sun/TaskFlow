@@ -1,0 +1,23 @@
+#titulo1{
+    text-align: center;
+    font-size: 80px;
+    background-color: brown;
+    border-radius: 30px;
+    color: aliceblue;
+     box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
+}
+#pagP{
+    background-color: antiquewhite;
+}
+#criarT{
+    border-radius: 30px;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    box-shadow: 10px 10px 10px rgba(3, 0, 0, 0.3);
+    margin: 0px;
+    padding: 150px;
+    gap: 2px;
+    width: 150px;
+    height: 50px;
+}

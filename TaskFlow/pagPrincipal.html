@@ -9,6 +9,7 @@
 <body id = "pagP">
     <div>
 <h1 id = "titulo1">Gerencie suas tarefas aqui</h1>
+<h2 id = "sub">Organize seu dia de forma simples e eficiente</h2>
     </div>
 
     <div id = "criarT">
@@ -57,11 +58,13 @@ let array = [];
     for (let i = 0; i < array.length; i++) {
         elemento.innerHTML += `
             <div class="tarefa">
+                
                 <h3>${array[i].titulo}</h3>
-                <p>${array[i].descricao}</p>
+                <textarea class = "texa">${array[i].descricao}</textarea>
                 <span>${array[i].status}</span>
                 <button onclick ="deletarTarefa(${i})">deletar</button>
             </div>
+           <p></p> 
         `;
     }
     //função de deletar tarefas

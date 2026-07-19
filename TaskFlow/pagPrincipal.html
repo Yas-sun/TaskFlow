@@ -8,6 +8,9 @@
 </head>
 <body id = "pagP">
     <div>
+        <button onclick="voltar()" class="bT">Voltar</button>
+    </div>
+    <div>
 <h1 id = "titulo1">Gerencie suas tarefas aqui</h1>
 <h2 id = "sub">Organize seu dia de forma simples e eficiente</h2>
     </div>
@@ -17,7 +20,7 @@
 <h3 class = "nC">Título:</h3>
 <input type="text" id = "titulo" class = "inp">
 <h3 class = "nC">Descrição:</h3>
-<textarea name="descrição" id="descricao" class = "texa" rows="10" cols="40">a</textarea> 
+<textarea name="descrição" id="descricao" class = "texa" rows="10" cols="40"></textarea> 
 <p></p>
 <button onclick="criarTarefa()" class="bC">criar</button>
     </div>
@@ -32,6 +35,11 @@
     </div>
 
     <script>
+
+//melhorias para lembrar dps: limitar a quantidade de caracteres que o usuario digita, fazer parte do sobre
+//
+//
+
         //classe tarefa
       class Tarefa {
     constructor(titulo, descricao, status = "🔴Pendente") {
@@ -89,6 +97,10 @@ let array = [];
                  array[j].status = "🟢Concluída"
             }
          mostrarTarefa();
+        }
+        //função de voltar ao menu
+        function voltar(){
+            window.location.href = "index.html";
         }
         
     </script>

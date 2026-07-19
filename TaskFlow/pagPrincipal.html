@@ -24,15 +24,17 @@
 <div class="bolha" id="b1"></div>
 <div class="bolha" id="b2"></div>
 <div class="bolha" id="b3"></div>
-<h2>Suas tarefas...</h2>
-
+<div>
+<h2 class = "localTarefas">Suas tarefas...</h2>
+<p></p>
+</div>
     <div id = "listaTarefas">
     </div>
 
     <script>
         //classe tarefa
       class Tarefa {
-    constructor(titulo, descricao, status = "pendente") {
+    constructor(titulo, descricao, status = "🔴Pendente") {
         this.titulo = titulo;
         this.descricao = descricao;
         this.status = status;
@@ -59,10 +61,15 @@ let array = [];
         elemento.innerHTML += `
             <div class="tarefa">
                 
-                <h3>${array[i].titulo}</h3>
-                <textarea class = "texa">${array[i].descricao}</textarea>
+                <h3 class = "titu">${array[i].titulo}</h3>
+               <p class="desc">${array[i].descricao}</p>
+                <div class="divStatus">
+               <p id = "pStatus">Status:</p>
                 <span>${array[i].status}</span>
-                <button onclick ="deletarTarefa(${i})">deletar</button>
+                <button onclick ="status(${i})" class = "btnS">.       .</button>
+                 </div>
+                <button onclick ="deletarTarefa(${i})" class = "bT">Deletar</button>
+              
             </div>
            <p></p> 
         `;
@@ -72,6 +79,16 @@ let array = [];
      function deletarTarefa(j){
         array.splice(j, 1);
         mostrarTarefa()
+        }
+        //função para mudar status
+        function status(j){
+            if(array[j].status == "🟢Concluída"){
+                array[j].status = "🔴Pendente";
+            }
+            else{
+                 array[j].status = "🟢Concluída"
+            }
+         mostrarTarefa();
         }
         
     </script>

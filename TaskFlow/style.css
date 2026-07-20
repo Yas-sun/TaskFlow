@@ -17,12 +17,20 @@
     box-shadow: 10px 10px 10px rgba(3, 0, 0, 0.3);
     margin: 0px auto;
     padding: 50px;
-    gap: 2px;
+    gap: 1px;
     width: 300px;
     margin-bottom: 20px;
     height: 360px;
       background-color:rgb(175, 146, 107);
       align-items: center;
+}
+#criarT::before{
+    content: "";
+    width: 100%;
+    height: 8px;
+    background: #d6b98c;
+    border-radius: 30px;
+    margin-bottom: 20px;
 }
 .inp{
     border-radius: 30px;
@@ -36,8 +44,9 @@
       color:  #4b2e2e;
     font-size: 32px;
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: 8px;
     font-weight: bold;
+    
 }
 .texa{
     width: 200px;
@@ -51,13 +60,19 @@
     margin-bottom: 6px;
 }
     .bC{
-        background-color: #4b2e2e;
         color: white;
         border-radius: 30px;
         width: 200px;
-        height: 75px;
+        height: 50px;
         font-size: 25px;
+           width: 180px;
+    background-color: #5d3838;
+    transition: 0.2s;
     }
+    .bC:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
     .bolha{
     position: fixed;
     border-radius: 50%;
@@ -106,7 +121,8 @@ font-size: 25px;
         .tarefa{
             box-shadow: 10px 10px 10px rgba(3, 0, 0, 0.3);
             width: 330px;
-            height: 240px;
+            min-height:260px;
+            height:auto;
             border-radius: 30px;
             padding: 15px;
             background-color: rgb(102, 72, 28);
@@ -116,6 +132,18 @@ font-size: 25px;
              margin: 0px auto;
 
         }
+        .tarefa::before{
+    content:"";
+
+    width:100%;
+    height:8px;
+
+    background:#b88d4a;
+
+    border-radius:30px;
+
+    margin-bottom:15px;
+}
         .localTarefas{
              font-size: 55px;
              background-color: rgb(92, 63, 26);
@@ -126,26 +154,43 @@ font-size: 25px;
              text-align: center;
             color: white;
             margin: 0px auto;
+            border: 2px solid #a88858;
         }
 
             .titu{
-            font-size: 30px;
-            color: antiquewhite;
-            font-style: italic;
-            margin: 0px;
+            font-size: 28px;
+    color: antiquewhite;
+    font-style: italic;
+    text-align: center;
+
+    width: 100%;
+    margin: 0 0 10px 0;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
             }
             .desc{
-            width: 200px;
-            height: 100px;
-            resize: none;
-            background-color: #aa977d60;
-            min-height: 80px;
-            color: white;
-            font-size: 15px;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-            margin: 0% auto;
-            text-align: center;
+            width: 90%;
+    height: 90px;
+
+    background: #9b7d56;
+    border: 1px solid #d6b98c;
+    border-radius: 12px;
+
+    color: white;
+    text-align: center;
+
+    padding: 10px;
+    margin-bottom: 15px;
+
+    line-height: 22px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    word-break: break-word;
+    overflow-wrap: break-word;
             }
         .bT{
             border-radius: 30px;
@@ -154,13 +199,18 @@ font-size: 25px;
             color: white;
             width: 120px;
             padding: 3px;
+            
         }
+        .bT:hover{
+    transform: scale(1.05);
+    cursor:pointer;
+}
             .btnS{
                   border-radius: 30px;
             background-color: #836d51ce;
             font-size: 20px;
-            color: white;
-            width: 30pxpx;
+            color: #836d51ce;
+            width: 30px;
             padding: 3px;
             }
             .divStatus{
@@ -182,7 +232,7 @@ font-size: 25px;
 
                 .divIndex{
                width: 700px;
-               height: 400px;
+               height: 450px;
               box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
                background-color: antiquewhite;
                border-radius: 30px;
@@ -192,23 +242,12 @@ font-size: 25px;
                
                 }
 
-                #indexT{
-                    background-color: #815d34;
-                    font-size: 60px;
-                    border-radius: 30px;
-                    color: white;
-                    width: 800px;
-                    
-                    text-align: center;
-                    
-                    margin: 0% autos;
-                    
-                }
+              
                 .bE{
                      border-radius: 30px;
               background-color: #836d51;
-              font-size: 20px;
-              color: white;
+              font-size: 45px;
+              color: rgb(209, 186, 135);
               width: 300px;
               height: 100px;
               padding: 3px;
@@ -218,4 +257,31 @@ font-size: 25px;
                     align-items: center;
                     text-align: center;
                     display: flex;
+                    justify-content: center;
+                }
+
+                  #indexT{
+                    background-color: #815d34;
+                    font-size: 60px;
+                    border-radius: 30px;
+                    color: white;
+                    width: 800px;
+                    
+                    text-align: center;
+                    
+                    margin: 0% auto;
+                    
+                }
+                #divGerenciar{
+                padding: 30px;
+                gap: 30px;
+                }
+                #divBotaoEntrar{
+                margin-top: 23px;
+                }
+
+                #imgUrso{
+                    width: 250px;
+                    height: 250px;
+                    margin: 0%;
                 }

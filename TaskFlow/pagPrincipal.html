@@ -12,7 +12,7 @@
     </div>
     <div>
 <h1 id = "titulo1">Gerencie suas tarefas aqui</h1>
-<h2 id = "sub">Organize seu dia de forma simples e eficiente</h2>
+<h2 id = "sub">Organize seu dia de forma simples</h2>
     </div>
 
     <div id = "criarT">
@@ -20,7 +20,7 @@
 <h3 class = "nC">Título:</h3>
 <input type="text" id = "titulo" class = "inp" maxlength="20">
 <h3 class = "nC">Descrição:</h3>
-<textarea name="descrição" id="descricao" class = "texa" rows="10" cols="40" maxlength="125"></textarea> 
+<textarea name="descrição" id="descricao" class = "texa" rows="10" cols="40" maxlength="100"></textarea> 
 <p></p>
 <button onclick="criarTarefa()" class="bC">criar</button>
     </div>
@@ -36,10 +36,6 @@
 
     <script>
 
-//melhorias para lembrar dps: limitar a quantidade de caracteres que o usuario digita, fazer parte do sobre
-//
-//
-
         //classe tarefa
       class Tarefa {
     constructor(titulo, descricao, status = "🔴Pendente") {
@@ -53,14 +49,21 @@ let array = [];
 
 //função para criação de tarefas
         function criarTarefa(){
-       const titulo = document.getElementById("titulo").value;
+       const titulo = document.getElementById("titulo").value.trim();
        const descricao = document.getElementById("descricao").value;
        const novaTarefa = new Tarefa(titulo, descricao);
+
+if (titulo === "") {
+    alert("Digite um título para a tarefa.");
+    return;
+}
+else{
        array.push(novaTarefa);
        document.getElementById("titulo").value = "";
        document.getElementById("descricao").value = "";
        mostrarTarefa();
         }
+    }
  //função para mostrar tarefas       
      function mostrarTarefa(){
         const elemento = document.querySelector("#listaTarefas");

@@ -44,8 +44,14 @@
         this.status = status;
     }
 }
+
 //array onde as tarefas irão ficar
 let array = [];
+
+//função de salvar tarefas
+function salvarTarefas(){
+     localStorage.setItem("taskflow", JSON.stringify(array));
+}
 
 //função para criação de tarefas
         function criarTarefa(){
@@ -59,11 +65,13 @@ if (titulo === "") {
 }
 else{
        array.push(novaTarefa);
+       salvarTarefas();
        document.getElementById("titulo").value = "";
        document.getElementById("descricao").value = "";
        mostrarTarefa();
         }
     }
+
  //função para mostrar tarefas       
      function mostrarTarefa(){
         const elemento = document.querySelector("#listaTarefas");
@@ -89,6 +97,7 @@ else{
      }
      function deletarTarefa(j){
         array.splice(j, 1);
+        salvarTarefas();
         mostrarTarefa()
         }
         //função para mudar status
@@ -99,13 +108,24 @@ else{
             else{
                  array[j].status = "🟢Concluída"
             }
-         mostrarTarefa();
+            salvarTarefas();
+            mostrarTarefa();
         }
         //função de voltar ao menu
         function voltar(){
             window.location.href = "index.html";
         }
-        
+              
+        //função para carregar tarefas
+        function carregarTarefas(){
+             const tarefasSalvas = localStorage.getItem("taskflow");
+         if (tarefasSalvas !== null){
+           array = JSON.parse(tarefasSalvas);
+           mostrarTarefa();
+        }
+
+        }
+        carregarTarefas();
     </script>
 </body>
 </html>

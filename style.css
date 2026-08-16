@@ -148,13 +148,19 @@ font-size: 25px;
              font-size: 55px;
              background-color: rgb(92, 63, 26);
              border-radius: 30px;
-             width: 1200px;
+             max-width: 1200px;
              height: 60px;
              align-self: center;
              text-align: center;
             color: white;
             margin: 0px auto;
             border: 2px solid #a88858;
+        }
+        #listaTarefas{
+            display: flex;
+            flex-direction: columm;
+            gap: 10px;
+            max-width: 600px;
         }
 
             .titu{
@@ -301,7 +307,7 @@ font-size: 25px;
                 }
                 .sobre{
                  font-size: 25px;   
-                 color: #4b2e2e;;
+                 color: #b4b1b1;;
                 }
                 .sM{
                    align-items: center;

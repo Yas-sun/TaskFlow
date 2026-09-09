@@ -1,35 +1,42 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bem-vindo</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body id = "index">
-  
-        <button class = "bT" onclick="openSobre()">sobre</button>
-        <div class="tI">
-        <h1 id = "indexT">Bem-vindo ao TaskFlow!</h1>
+
+<body id="index">
+    <header id="headerIndex">
+         
+         <button id="sobreInício" onclick="openSobre()">sobre</button>
+           <h2>Bem-vindo</h2>
+        <h1 id="indexT">TaskFlow</h1>
+    
+    </header>
+    <main>
+        <div id="divIndex">
+
+                <h2 id="subT">🍯Regencie suas tarefas de forma rápida e eficiente!</h2>
+          
+            <img src="ursinho.jpg" alt="ursinho" id="imgUrso">
+            <div id="divBotaoEntrar">
+                <button id="bE" onclick="openpage()">entrar</button>
+            </div>
         </div>
-          <div class = "divIndex">
-            <div id = "divRegenciar">
-<h2>Regencie suas tarefas de forma rápida e eficiente!</h2>
-</div>
-<img src="ursinho.jpg" alt="ursinho" id = "imgUrso">
-<div id = "divBotaoEntrar">
-        <button class = "bE" onclick="openpage()">entrar</button>
-        </div>
-    </div>
+    </main>
 </body>
 
 <script>
-function openpage (){
-    window.location.href = "pagPrincipal.html";
-}
-function openSobre (){
-    window.location.href = "sobre.html";
-}
+    function openpage() {
+        window.location.href = "pagPrincipal.html";
+    }
+    function openSobre() {
+        window.location.href = "sobre.html";
+    }
 
 </script>
+
 </html>

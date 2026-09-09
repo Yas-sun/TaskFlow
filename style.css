@@ -1,30 +1,41 @@
-#titulo1{
-    text-align: center;
-    font-size: 80px;
-    background-color: rgb(92, 63, 26);
-    border-radius: 30px;
+#titulo1 {
+    font-size: 30px;
     color: aliceblue;
-     box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
 }
-#pagP{
+
+#pagP {
     background-color: antiquewhite;
+    font-family: cursive;
 }
-#criarT{
-    border-radius: 30px;
+
+
+#headerP {
+    background-color: #815d34;
+    display: flex;
     justify-content: center;
+    align-items: center;
+    gap: 70px;
+    height: 80px;
+    padding: 5px;
+    border: solid 2px rgb(158, 129, 85);
+}
+
+#criarT {
+    border-radius: 15px;
     flex-direction: column;
     display: flex;
     box-shadow: 10px 10px 10px rgba(3, 0, 0, 0.3);
-    margin: 0px auto;
-    padding: 50px;
-    gap: 1px;
+    margin: auto;
+    padding: 30px;
+    gap: 0px;
     width: 300px;
-    margin-bottom: 20px;
+    margin-bottom: 40px;
     height: 360px;
-      background-color:rgb(175, 146, 107);
-      align-items: center;
+    background-color: rgb(175, 146, 107);
+    align-items: center;
 }
-#criarT::before{
+
+#criarT::before {
     content: "";
     width: 100%;
     height: 8px;
@@ -32,139 +43,166 @@
     border-radius: 30px;
     margin-bottom: 20px;
 }
-.inp{
+
+.inp {
     border-radius: 30px;
     width: 200px;
+    height: 200px;
     align-items: center;
+    border: none;
+    outline: none;
+      font-size: 18px;
+    font-family: cursive;
+    color: #422f1a;
+    text-align: center;
 }
 
-#tC{
+#tC {
     font-size: 25px;
-    display: flex;
-      color:  #4b2e2e;
-    font-size: 32px;
-    text-align: center;
-    margin-bottom: 8px;
-    font-weight: bold;
-    
+    color: #4b2e2e;
+    font-size: 35px;
+    margin: 0%;
 }
-.texa{
+
+.texa {
     width: 200px;
-    height: 150px;
+    height: 250px;
+    line-height: 50px;
+    border-radius: 20px;
+    border: none;
     resize: none;
+    outline: none;
+    font-size: 18px;
+    font-family: cursive;
+    color: #422f1a;
+    text-align: center;
 }
-.nC{
-     color: #4b2e2e;
+
+.nC {
+    color: #4b2e2e;
     font-size: 18px;
     font-weight: 600;
     margin-bottom: 6px;
 }
-    .bC{
-        color: white;
-        border-radius: 30px;
-        width: 200px;
-        height: 50px;
-        font-size: 25px;
-           width: 180px;
-    background-color: #5d3838;
-    transition: 0.2s;
-    }
-    .bC:hover{
+
+#bC {
+    color: white;
+    border-radius: 30px;
+    border:none;
+    padding: 10px;
+    font-size: 30px;
+    width: 180px;
+    background-color: #502f09;
+    font-family: cursive;
+}
+
+#bC:hover {
     transform: scale(1.05);
     cursor: pointer;
+    background-color: rgb(231, 188, 136);
+    border: solid 2px  #502f09;
+    color:  #502f09;
 }
-    .bolha{
+
+.bolha {
     position: fixed;
     border-radius: 50%;
-    background: rgba(139,69,19,.07);
+    background: rgba(139, 69, 19, .07);
     z-index: -1;
     animation: flutuar 8s ease-in-out infinite;
 }
 
-@keyframes flutuar{
-    0%{
+@keyframes flutuar {
+    0% {
         transform: translateY(0px);
     }
 
-    50%{
+    50% {
         transform: translateY(-20px);
     }
 
-    100%{
+    100% {
         transform: translateY(0px);
     }
 }
-#b1{
+
+#b1 {
     width: 250px;
     height: 250px;
     top: 50px;
     left: -80px;
 }
 
-#b2{
+#b2 {
     width: 180px;
     height: 180px;
     bottom: 80px;
     right: 60px;
 }
 
-#b3{
+#b3 {
     width: 120px;
     height: 120px;
     top: 400px;
     left: 70%;
 }
-    #sub{
-font-size: 25px;
 
-    }
-        .tarefa{
-            box-shadow: 10px 10px 10px rgba(3, 0, 0, 0.3);
-            width: 330px;
-            min-height:260px;
-            height:auto;
-            border-radius: 30px;
-            padding: 15px;
-            background-color: rgb(102, 72, 28);
-            align-items: center;
-            display: flex;
-            flex-direction: column;
-             margin: 0px auto;
-
-        }
-        .tarefa::before{
-    content:"";
-
-    width:100%;
-    height:8px;
-
-    background:#b88d4a;
-
-    border-radius:30px;
-
-    margin-bottom:15px;
+#sub {
+    font-size: 25px;
+    color: #4b2e2e;
+    text-align: center;
 }
-        .localTarefas{
-             font-size: 55px;
-             background-color: rgb(92, 63, 26);
-             border-radius: 30px;
-             max-width: 1200px;
-             height: 60px;
-             align-self: center;
-             text-align: center;
-            color: white;
-            margin: 0px auto;
-            border: 2px solid #a88858;
-        }
-        #listaTarefas{
-            display: flex;
-            flex-direction: columm;
-            gap: 10px;
-            max-width: 600px;
-        }
 
-            .titu{
-            font-size: 28px;
+.tarefa {
+    box-shadow: 10px 10px 10px rgba(3, 0, 0, 0.3);
+    width: 330px;
+    min-height: 260px;
+    height: auto;
+    border-radius: 30px;
+    padding: 15px;
+    background-color: rgb(102, 72, 28);
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin: 0px auto;
+
+}
+
+.tarefa::before {
+    content: "";
+
+    width: 100%;
+    height: 8px;
+
+    background: #b88d4a;
+
+    border-radius: 30px;
+
+    margin-bottom: 15px;
+}
+
+#localTarefas {
+    font-size: 25px;
+    padding: 1px;
+    background-color: rgb(92, 63, 26);
+    border-radius: 30px;
+    max-width: 600px;
+    text-align: center;
+    color: white;
+    margin: auto;
+    margin-bottom: 40px;
+    border: 2px solid #a88858;
+}
+
+#listaTarefas {
+    display: flex;
+    flex-direction: columm;
+    gap: 10px;
+    max-width: 600px;
+}
+
+.titu {
+    font-size: 28px;
     color: antiquewhite;
     font-style: italic;
     text-align: center;
@@ -175,9 +213,10 @@ font-size: 25px;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-            }
-            .desc{
-            width: 90%;
+}
+
+.desc {
+    width: 90%;
     height: 90px;
 
     background: #9b7d56;
@@ -197,129 +236,166 @@ font-size: 25px;
 
     word-break: break-word;
     overflow-wrap: break-word;
-            }
-        .bT{
-            border-radius: 30px;
-            background-color: #836d51ce;
-            font-size: 20px;
-            color: white;
-            width: 120px;
-            padding: 3px;
-            
-        }
-        .bT:hover{
-    transform: scale(1.05);
-    cursor:pointer;
 }
-            .btnS{
-                  border-radius: 30px;
-            background-color: #836d51ce;
-            font-size: 20px;
-            color: #836d51ce;
-            width: 30px;
-            padding: 3px;
-            }
-            .divStatus{
-                align-items: center;
-                text-align: center;
-                display: flex;
-                gap: 10px;
-                margin: 0%;
-            }
 
-            #pStatus{
-                font-size: 20px;
-                color: bisque;
-                font-style: oblique;
-            }
+.bT {
+     height: 40px;
+    width: 120px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 20px;
+    color: rgb(75, 52, 17);
+    background-color: #ddc8ac;
+    cursor: pointer;
+    font-size: 20px;
+    font-family: cursive;
+}
 
-            #index{
-                background-image: url(download\ \(6\).jpg);            }
+.bT:hover {
+    transform: scale(1.05);
+}
 
-                .divIndex{
-               width: 700px;
-               height: 450px;
-              box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
-               background-color: antiquewhite;
-               border-radius: 30px;
-               align-items: center;
-               margin: 0% auto;
-               text-align: center;
-               
-                }
+.btnS {
+    border-radius: 30px;
+    border: none;
+    background-color: #836d51ce;
+    font-size: 20px;
+    color: #836d51ce;
+    width: 30px;
+    padding: 3px;
+}
 
-              
-                .bE{
-                     border-radius: 30px;
-              background-color: #836d51;
-              font-size: 45px;
-              color: rgb(209, 186, 135);
-              width: 300px;
-              height: 100px;
-              padding: 3px;
-                }
-                .tI{
-                  
-                    align-items: center;
-                    text-align: center;
-                    display: flex;
-                    justify-content: center;
-                }
+.divStatus {
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    margin: 0%;
+}
 
-                  #indexT{
-                    background-color: #815d34;
-                    font-size: 60px;
-                    border-radius: 30px;
-                    color: white;
-                    width: 800px;
-                    
-                    text-align: center;
-                    
-                    margin: 0% auto;
-                    
-                }
-                #divGerenciar{
-                padding: 30px;
-                gap: 30px;
-                }
-                #divBotaoEntrar{
-                margin-top: 23px;
-                }
+#pStatus {
+    font-size: 20px;
+    color: bisque;
+    font-style: oblique;
+}
 
-                #imgUrso{
-                    width: 250px;
-                    height: 250px;
-                    margin: 0%;
-                }
-                #sobremim{
-                      background-image: url(download\ \(6\).jpg);
-                }
-                .divSobre{
-                   box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
-                   align-items: center;
-                   text-align: center;
-                   width: 500px; 
-                   height: 400px; 
-                   margin:auto;
-                   border-radius: 30px;
-                   padding: 30px;
-                   background-color: #815d34;
-                }
-                .sobre{
-                 font-size: 25px;   
-                 color: #b4b1b1;;
-                }
-                .sM{
-                   align-items: center;
-                   text-align: center;
-                   margin:auto;
-                   border-radius: 30px;
-                   padding: 30px;
-                }
-                #ts{
-                    background-color: #a88858;
-                    border-radius: 30px;
-              font-size: 50px;
-              color: #4b2e2e;
-                }
-                
+/* parte do index!!!!!!!!!! */
+
+#headerIndex {
+     background-color: #815d34;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    height: 80px;
+    border: solid 1px beige;
+}
+
+#headerIndex h2{
+    color: rgb(255, 251, 245);
+}
+
+#sobreInício {
+    height: 40px;
+    width: 120px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 20px;
+    color: rgb(75, 52, 17);
+    background-color: #ddc8ac;
+    cursor: pointer;
+    font-size: 20px;
+    font-family: cursive;
+}
+
+#index {
+    background-image: url(download\ \(6\).jpg);
+    font-family: cursive;
+}
+
+#divIndex {
+    max-width: 700px;
+    height: 450px;
+    box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
+    background-color: antiquewhite;
+    border-radius: 10px;
+    margin: auto;
+    text-align: center;
+    padding: 10px;
+    margin-top: 50px;
+}
+#subT{
+    color: #3f2508;
+}
+
+#bE {
+
+    border-radius: 20px;
+    background-color: #836d51;
+    font-size: 45px;
+    color: rgb(255, 241, 210);
+    width: 200px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-family: cursive;
+}
+#bE:hover{
+     background-color: rgb(255, 203, 92);
+     color: #836d51;
+     border: solid 3px #836d51;
+}
+#indexT {
+    font-size: 30px;
+    color: white;
+}
+
+#divBotaoEntrar {
+    margin-top: 23px;
+}
+
+#imgUrso {
+    width: 220px;
+    height: 220px;
+    margin: 0%;
+    border-radius: 20px;
+    border: solid 2px;
+}
+ 
+/* !PARTE DO SOBRE MIM! */
+
+#headerSobre{
+     background-color: #815d34;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    height: 80px;
+    border: solid 1px beige;
+}
+#sobremim {
+    background-image: url(download\ \(6\).jpg);
+    font-family: cursive;
+}
+
+.divSobre {
+    box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 500px;
+    max-height: 500px;
+    padding: 10px;
+    margin: auto;
+    border-radius: 30px;
+    background-color: #815d34;
+    margin-top: 50px;
+}
+
+.sobre {
+    font-size: 25px;
+    color: #ffffffe1;
+}
+
+#ts {
+    font-size: 50px;
+    color: #e9dddd;
+}
